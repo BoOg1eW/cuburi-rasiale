@@ -161,7 +161,7 @@ class ColorMatchGame:
         else:
             clicked_color = self.player2_colors[button_index]
         
-        # Check if it matches
+        # Check if it matchess
         if clicked_color == current_color:
             # Award point
             if player == 1:
